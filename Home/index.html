@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Group 02</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link rel="stylesheet" href="css/style.css">
+</head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container">
+    <a class="navbar-brand" href="#"><h3> <span class="text-primary">Black </span>Forge </h3></a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+      data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+      aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="../About/about.html">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="../Menu/menu.html">Menu</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="../Reservations/reservations.html">Reservations</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="../Contact/contact.html">Contact</a>
+        </li>
+        <li class="nav-item ms-lg-3">
+          <a class="btn btn-primary" href="../Reservations/reservations.html">Reserve a table</a>
+        </li>
+      </ul> 
+    </div>
+  </div>
+</nav>
+
+<section id="home" class="hero position-relative vh-100 d-flex align-items-center justify-content-center">
+  <img src="images/hero2.jpg"
+    class="img-fluid w-100 h-100 position-absolute top-0 start-0 object-fit-cover" alt="Delicious Food" style="z-index:1;">
+  <div class="container position-relative z-2 text-center text-white">
+    <h1 class="hero-heading display-3 fw-bold mb-4">Welcome to Black Forge Restaurant</h1>
+    <p class="lead mb-4">Experience the finest dining with us. Delicious food, cozy atmosphere, and exceptional service await you.</p>
+    <div>
+      <a href="../Reservations/reservations.html" class="btn btn-primary btn-lg me-3">Reserve a Table</a>
+      <a href="../Menu/menu.html" class="btn btn-outline-light btn-lg">View Menu</a>
+    </div>
+  </div>
+</section>
+
+<section class="about-us py-5 bg-light">
+  <div class="container">
+    <div class="row text-center mb-5">
+      <div class="col">
+        <h2 class="section-title">About Us</h2>
+      </div>
+    </div>
+    
+    <div class="row align-items-center">
+      <!-- Carousel Column -->
+      <div class="col-lg-6 mb-4 mb-lg-0">
+        <div id="aboutCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="images/about1.jpg" class="d-block w-100 rounded" alt="Slide 1">
+            </div>
+            <div class="carousel-item">
+              <img src="images/about2.jpg" class="d-block w-100 rounded" alt="Slide 2">
+            </div>
+            <!-- Add more slides if needed -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Text Column -->
+      <div class="col-lg-6">
+        <p>Welcome to our restaurant, where tradition meets taste. We serve freshly prepared dishes with love and care, offering a unique dining experience you'll always remember.</p>
+        <a href="../About/about.html" class="btn btn-success mt-3">Read More</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="featured-dishes py-5 bg-light">
+  <div class="container">
+    <div class="col-12 text-center mb-5">
+      <h2 class="section-title">Featured Dishes</h2>
+    </div>
+    <div id="featuredCarousel" class="carousel slide">
+      <div class="carousel-inner">
+
+        <div class="carousel-item active">
+          <div class="row">
+            <div class="col-md-4">
+              <div class="card">
+                <img src="images/dish1.jpg" class="card-img-top" alt="Chicken Wings">
+                <div class="card-body">
+                  <h5 class="card-title">Chicken Wings</h5>
+                  <p class="card-text">Spicy wings with dip</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4 d-none d-md-block">
+              <div class="card">
+                <img src="images/dish2.jpg" class="card-img-top" alt="Garlic Bread">
+                <div class="card-body">
+                  <h5 class="card-title">Garlic Bread</h5>
+                  <p class="card-text">Toasted with garlic & butter.</p>
+                  </div>
+              </div>
+            </div>
+            <div class="col-md-4 d-none d-md-block">
+              <div class="card">
+                <img src="images/dish3.jpg" class="card-img-top" alt="Seafood">
+                <div class="card-body">
+                  <h5 class="card-title">Tiramisu</h5>
+                  <p class="card-text">Italian coffee dessert.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item active">
+          <div class="row">
+            <div class="col-md-4">
+              <div class="card">
+                <img src="images/dish4.jpg" class="card-img-top" alt="Roast Chicken">
+                <div class="card-body">
+                  <h5 class="card-title">Roast Chicken</h5>
+                  <p class="card-text">Seasoned chicken roasted to perfection.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4 d-none d-md-block">
+              <div class="card">
+                <img src="images/dish5.jpg" class="card-img-top" alt="Pasta">
+                <div class="card-body">
+                  <h5 class="card-title">Creamy Pasta</h5>
+                  <p class="card-text">Rich cream sauce with parmesan & garlic.</p>
+                  </div>
+              </div>
+            </div>
+            <div class="col-md-4 d-none d-md-block">
+              <div class="card">
+                <img src="images/dish6.jpg" class="card-img-top" alt="Seafood">
+                <div class="card-body">
+                  <h5 class="card-title">Caesar Salad</h5>
+                  <p class="card-text">Romaine lettuce with Caesar dressing.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Add more carousel-item blocks if needed -->
+
+      </div>
+
+      <!-- Carousel Controls -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#featuredCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#featuredCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+
+    <div class="text-center mt-4">
+      <a href="../Menu/menu.html" class="btn btn-dark">View Full Menu</a>
+    </div>
+  </div>
+</section>
+
+<section class="testimonials py-5 bg-light">
+  <div class="container">
+    <div class="col-12 text-center mb-5">
+      <h2 class="section-title">What Our Customers Say</h2>
+    </div>
+    <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="testimonial text-center">
+            <p class="fs-5 fst-italic">"The food was absolutely amazing and the ambiance was perfect. Highly recommend!"</p>
+            <h5 class="mt-2">– Sarah M.</h5>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="testimonial text-center">
+            <p class="fs-5 fst-italic">"Best dining experience I've had in years. Friendly staff and delicious meals."</p>
+            <h5 class="mt-2">– Jason K.</h5>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="testimonial text-center">
+            <p class="fs-5 fst-italic">"A hidden gem! Every dish was packed with flavor. We'll definitely be back."</p>
+            <h5 class="mt-2">– Priya D.</h5>
+            </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="gallery" class="container py-5">
+  <div class="col-12 text-center mb-5">
+      <h2 class="section-title">Gallery</h2>
+  </div>
+  <div class="row g-3">
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="images/gallery1.jpg" class="glightbox" data-gallery="gallery1">
+          <img src="images/gallery1.jpg" alt="Dish 1" class="img-fluid gallery-img" />
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="images/gallery2.jpg" class="glightbox" data-gallery="gallery1">
+          <img src="images/gallery2.jpg" alt="Dish 2" class="img-fluid gallery-img" />
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="images/gallery3.jpg" class="glightbox" data-gallery="gallery1">
+          <img src="images/gallery3.jpg" alt="Dish 3" class="img-fluid gallery-img" />
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="images/gallery4.jpg" class="glightbox" data-gallery="gallery1">
+          <img src="images/gallery4.jpg" alt="Dish 4" class="img-fluid gallery-img" />
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="images/gallery5.jpg" class="glightbox" data-gallery="gallery1">
+          <img src="images/gallery5.jpg" alt="Dish 1" class="img-fluid gallery-img" />
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="images/gallery6.jpg" class="glightbox" data-gallery="gallery1">
+          <img src="images/gallery6.jpg" alt="Dish 2" class="img-fluid gallery-img" />
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="images/gallery7.jpg" class="glightbox" data-gallery="gallery1">
+          <img src="images/gallery7.jpg" alt="Dish 3" class="img-fluid gallery-img" />
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="images/gallery8.jpg" class="glightbox" data-gallery="gallery1">
+          <img src="images/gallery8.jpg" alt="Dish 4" class="img-fluid gallery-img" />
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+  <script>
+    const lightbox = GLightbox({
+      selector: '.glightbox'
+    });
+  </script>
+</section>
+<br><br>
+
+<footer class="bg-dark text-light pt-5 pb-4">
+  <div class="container">
+    <div class="row">
+
+      <!-- Logo and description -->
+      <div class="col-md-3 mb-4">
+        <h4 class="text-warning">Black Forge</h4>
+        <p>Experience the art of fine dining with our exquisite cuisine, impeccable service, and elegant atmosphere.</p>
+        <div class="d-flex gap-3">
+          <a href="#" class="text-light"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="text-light"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="text-light"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="text-light"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-2 offset-md-1 mb-4">
+        <h5 class="text-warning">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="../Home/index.html" class="text-light text-decoration-none">Home</a></li>
+          <li><a href="../About/about.html" class="text-light text-decoration-none">About</a></li>
+          <li><a href="../Menu/menu.html" class="text-light text-decoration-none">Menu</a></li>
+          <li><a href="../Reservations/reservations.html" class="text-light text-decoration-none">Reservations</a></li>
+          <li><a href="../Contact/contact.html" class="text-light text-decoration-none">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Opening Hours -->
+      <div class="col-md-3 mb-4">
+        <h5 class="text-warning">Opening Hours</h5>
+        <p>Monday - Saturday: 5:00 PM - 11:00 PM</p>
+        <p>Sunday: 5:00 PM - 9:00 PM</p>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="col-md-3 offset-md-0.9 mb-4">
+        <h5 class="text-warning">Contact</h5>
+        <p><i class="fas fa-envelope me-2"></i>info@blackforge.com</p>
+        <p><i class="fas fa-phone me-2"></i>+1 234 567 890</p>
+        <p><i class="fas fa-map-marker-alt me-2"></i>123 Main St, Kurunegala, Sri Lanka</p>
+      </div>
+
+    </div>
+
+    <!-- Copyright -->
+    <div class="text-center pt-3 border-top border-secondary mt-4">
+      <small>© 2025 Black Forge. All rights reserved.</small>
+    </div>
+  </div>
+</footer>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <!-- GLightbox CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" rel="stylesheet" />
+
+    <!-- GLightbox JS -->
+    <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+
+</body>
+</html>

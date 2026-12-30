@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Black Forge — Menu</title>
+
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+
+<!-- Use site styles (dark red) -->
+<link rel="stylesheet" href="../Home/css/style.css">
+
+<style>
+  :root{ --brand:#620707; }
+  body { font-family: 'Playfair Display', serif; background-color: #fffaf3; color: #4e342e; }
+  h2.section-title { text-align: center; margin: 40px 0 30px; color: var(--brand); font-weight: 600; }
+  .card { border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); background-color: #fffdf8; }
+  .card img { border-radius: 12px 12px 0 0; height: 200px; object-fit: cover; }
+  .nav-tabs .nav-link { color:#4e342e; font-weight:500; }
+  .nav-tabs .nav-link.active { background-color: var(--brand); color:#fff !important; }
+  .fw-bold.text-danger { color: var(--brand) !important; }
+  .drink-subtitle { text-align:center; margin-top:30px; margin-bottom:20px; font-size:1.5rem; color:var(--brand); font-weight:600;}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR (unified with Home) -->
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container">
+    <a class="navbar-brand" href="../Home/index.html"><h3><span class="text-primary">Black </span>Forge</h3></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="../Home/index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="./menu.html">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="../Reservations/reservations.html">Reservations</a></li>
+        <li class="nav-item"><a class="nav-link" href="../About/about.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="../Contact/contact.html">Contact</a></li>
+        <li class="nav-item ms-lg-3"><a class="btn btn-primary" href="../Reservations/reservations.html">Reserve a table</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- MENU -->
+<div class="container my-5">
+  <h2 class="section-title">Our Menu</h2>
+
+  <!-- Tabs -->
+  <ul class="nav nav-tabs justify-content-center mb-4" id="menuTabs" role="tablist">
+    <li class="nav-item"><button class="nav-link active" id="starters-tab" data-bs-toggle="tab" data-bs-target="#starters" type="button">Starters</button></li>
+    <li class="nav-item"><button class="nav-link" id="mains-tab" data-bs-toggle="tab" data-bs-target="#mains" type="button">Mains</button></li>
+    <li class="nav-item"><button class="nav-link" id="drinks-tab" data-bs-toggle="tab" data-bs-target="#drinks" type="button">Drinks</button></li>
+    <li class="nav-item"><button class="nav-link" id="desserts-tab" data-bs-toggle="tab" data-bs-target="#desserts" type="button">Desserts</button></li>
+    <li class="nav-item"><button class="nav-link" id="offers-tab" data-bs-toggle="tab" data-bs-target="#offers" type="button">Special Offers</button></li>
+  </ul>
+
+  <div class="tab-content">
+
+    <!-- STARTERS (image names unchanged) -->
+    <div class="tab-pane fade show active" id="starters">
+      <div class="row g-4">
+        <div class="col-md-4"><div class="card"><img src="src/img.bruschetta.jpg" class="card-img-top rounded" alt="Bruschetta"><div class="card-body"><h5 class="card-title">Bruschetta</h5><p class="card-text">Grilled bread with tomatoes & basil.</p><p class="fw-bold text-danger">$6.99</p></div></div></div>
+        <div class="col-md-4"><div class="card"><img src="src/img.tomato soup.jpg" class="card-img-top rounded" alt="Tomato Soup"><div class="card-body"><h5 class="card-title">Tomato Soup</h5><p class="card-text">Creamy tomato soup.</p><p class="fw-bold text-danger">$5.49</p></div></div></div>
+        <div class="col-md-4"><div class="card"><img src="src/img.caesar salad.jpg" class="card-img-top rounded" alt="Caesar Salad"><div class="card-body"><h5 class="card-title">Caesar Salad</h5><p class="card-text">Romaine lettuce with Caesar dressing.</p><p class="fw-bold text-danger">$7.49</p></div></div></div>
+        <div class="col-md-4"><div class="card"><img src="src/img.spring rolls.jpg" class="card-img-top rounded" alt="Spring Rolls"><div class="card-body"><h5 class="card-title">Spring Rolls</h5><p class="card-text">Crispy veggie rolls.</p><p class="fw-bold text-danger">$6.99</p></div></div></div>
+        <div class="col-md-4"><div class="card"><img src="src/img.garlic bread.jpg" class="card-img-top rounded" alt="Garlic Bread"><div class="card-body"><h5 class="card-title">Garlic Bread</h5><p class="card-text">Toasted with garlic & butter.</p><p class="fw-bold text-danger">$4.99</p></div></div></div>
+        <div class="col-md-4"><div class="card"><img src="src/img.stuffed mushrooms.jpg" class="card-img-top rounded" alt="Stuffed Mushrooms"><div class="card-body"><h5 class="card-title">Stuffed Mushrooms</h5><p class="card-text">Cheese & herbs inside.</p><p class="fw-bold text-danger">$7.99</p></div></div></div>
+        <div class="col-md-4"><div class="card"><img src="src/img.chicken wings.jpg" class="card-img-top rounded" alt="Chicken Wings"><div class="card-body"><h5 class="card-title">Chicken Wings</h5><p class="card-text">Spicy wings with dip.</p><p class="fw-bold text-danger">$8.99</p></div></div></div>
+        <div class="col-md-4"><div class="card"><img src="src/img.nachos.jpg" class="card-img-top rounded" alt="Nachos"><div class="card-body"><h5 class="card-title">Nachos</h5><p class="card-text">Cheesy nachos with salsa.</p><p class="fw-bold text-danger">$6.99</p></div></div></div>
+        <div class="col-md-4"><div class="card"><img src="src/img.cheese platter.jpg" class="card-img-top rounded" alt="Cheese Platter"><div class="card-body"><h5 class="card-title">Cheese Platter</h5><p class="card-text">Assorted cheese with crackers.</p><p class="fw-bold text-danger">$9.49</p></div></div></div>
+        <div class="col-md-4"><div class="card"><img src="src/img.shrimp cocktail.jpg" class="card-img-top rounded" alt="Shrimp Cocktail"><div class="card-body"><h5 class="card-title">Shrimp Cocktail</h5><p class="card-text">Chilled shrimp with sauce.</p><p class="fw-bold text-danger">$10.99</p></div></div></div>
+      </div>
+    </div>
+
+    <!-- MAINS (image names unchanged) -->
+    <div class="tab-pane fade" id="mains">
+      <div class="row g-4">
+        <div class="col-md-4"><div class="card"><img src="src/img.creamy pasta.jpg" class="card-img-top img-thumbnail" alt="Creamy Pasta"><div class="card-body"><h5 class="card-title">Creamy Pasta</h5><p class="card-text">Rich cream sauce with parmesan & garlic.</p><p class="fw-bold text-danger">$12.99</p></div></div></div>
+        <div class="col-md-4"><div class="card"><img src="src/img.grilled steak.jpg" class="card-img-top img-thumbnail" alt="Grilled Steak"><div class="card-body"><h5 class="card-title">Grilled Steak</h5><p class="card-text">Juicy steak grilled to perfection.</p><p class="fw-bold text-danger">$18.99</p></div></div></div>
+        <div class="col-md-4"><div class="card"><img src="src/img.cheese burger.jpg" class="card-img-top img-thumbnail" alt="Cheeseburger"><div class="card-body"><h5 class="card-title">Cheeseburger</h5><p class="card-text">Beef patty with cheese & lettuce.</p><p class="fw-bold text-danger">$11.99</p></div></div></div>
+        <div class="col-md-4"><div class="card"><img src="src/img.pizza margherita.jpg" class="card-img-top img-thumbnail" alt="Margherita Pizza"><div class="card-body"><h5 class="card-title">Margherita Pizza</h5><p class="card-text">Classic pizza with mozzarella & basil.</p><p class="fw-bold text-danger">$13.99</p></div></div></div>
+        <div class="col-md-4"><div class="card"><img src="src/imh.grilled salmon.jpg" class="card-img-top img-thumbnail" alt="Grilled Salmon"><div class="card-body"><h5 class="card-title">Grilled Salmon</h5><p class="card-text">Served with lemon butter sauce.</p><p class="fw-bold text-danger">$16.99</p></div></div></div>
+        <div class="col-md-4"><div class="card"><img src="src/img.roast chicken.jpg" class="card-img-top img-thumbnail" alt="Roast Chicken"><div class="card-body"><h5 class="card-title">Roast Chicken</h5><p class="card-text">Seasoned chicken roasted to perfection.</p><p class="fw-bold text-danger">$14.99</p></div></div></div>
+        <div class="col-md-4"><div class="card"><img src="src/img.veg stir fry.jpg" class="card-img-top img-thumbnail" alt="Veg Stir Fry"><div class="card-body"><h5 class="card-title">Veggie Stir Fry</h5><p class="card-text">Fresh vegetables stir fried with sauce.</p><p class="fw-bold text-danger">$10.99</p></div></div></div>
+      </div>
+    </div>
+
+    <!-- DRINKS (image names unchanged) -->
+    <div class="tab-pane fade" id="drinks">
+      <div class="drink-subtitle">Non-Alcoholic Drinks</div>
+      <div class="row g-4 mb-4">
+        <div class="col-md-4"><div class="card"><img src="src/img.cappuccino.jpg" class="card-img-top rounded" alt="Cappuccino"><div class="card-body"><h5 class="card-title">Cappuccino</h5><p class="card-text">Italian coffee.</p><p class="fw-bold text-danger">$3.99</p></div></div></div>
+        <div class="col-md-4"><div class="card"><img src="src/img.orange juice.jpg" class="card-img-top rounded" alt="Orange Juice"><div class="card-body"><h5 class="card-title">Orange Juice</h5><p class="card-text">Freshly squeezed.</p><p class="fw-bold text-danger">$3.49</p></div></div></div>
+        <div class="col-md-4"><div class="card"><img src="src/img.berry smoothie.jpg" class="card-img-top rounded" alt="Berry Smoothie"><div class="card-body"><h5 class="card-title">Berry Smoothie</h5><p class="card-text">Mixed berries smoothie.</p><p class="fw-bold text-danger">$5.49</p></div></div></div>
+        <div class="col-md-4"><div class="card"><img src="src/img.chocolate milkshake.jpg" class="card-img-top rounded" alt="Chocolate Milkshake"><div class="card-body"><h5 class="card-title">Chocolate Milkshake</h5><p class="card-text">Creamy milkshake.</p><p class="fw-bold text-danger">$4.99</p></div></div></div>
+      </div>
+
+      <div class="drink-subtitle">Alcoholic Drinks</div>
+      <div class="row g-4 mb-4">
+        <div class="col-md-4"><div class="card"><img src="src/]img.classic martini.jpg" class="card-img-top img-thumbnail" alt="Classic Martini"><div class="card-body"><h5 class="card-title">Classic Martini</h5><p class="card-text">Gin & vermouth cocktail.</p><p class="fw-bold text-danger">$9.99</p></div></div></div>
+        <div class="col-md-4"><div class="card"><img src="src/img.margarita.jpg" class="card-img-top img-thumbnail" alt="Margarita"><div class="card-body"><h5 class="card-title">Margarita</h5><p class="card-text">Tequila, lime, triple sec.</p><p class="fw-bold text-danger">$10.49</p></div></div></div>
+        <div class="col-md-4"><div class="card"><img src="src/img.tropical cocktail.jpg" class="card-img-top img-thumbnail" alt="Tropical Cocktail"><div class="card-body"><h5 class="card-title">Tropical Cocktail</h5><p class="card-text">Rum, pineapple, coconut.</p><p class="fw-bold text-danger">$11.99</p></div></div></div>
+      </div>
+    </div>
+
+    <!-- DESSERTS (image names unchanged) -->
+    <div class="tab-pane fade" id="desserts">
+      <div class="row g-4">
+        <div class="col-md-4"><div class="card"><img src="src/img.cheesecake.jpg" class="card-img-top img-fluid" alt="Cheesecake"><div class="card-body"><h5 class="card-title">Cheesecake</h5><p class="card-text">Classic cheesecake.</p><p class="fw-bold text-danger">$7.49</p></div></div></div>
+        <div class="col-md-4"><div class="card"><img src="src/img.vanila icecream.jpg" class="card-img-top img-fluid" alt="Vanilla Ice Cream"><div class="card-body"><h5 class="card-title">Vanilla Ice Cream</h5><p class="card-text">Smooth vanilla.</p><p class="fw-bold text-danger">$4.99</p></div></div></div>
+        <div class="col-md-4"><div class="card"><img src="src/img.chocolatecake.jpg" class="card-img-top img-fluid" alt="Chocolate Cake"><div class="card-body"><h5 class="card-title">Chocolate Cake</h5><p class="card-text">Rich chocolate layers.</p><p class="fw-bold text-danger">$6.99</p></div></div></div>
+        <div class="col-md-4"><div class="card"><img src="src/img.brownie.jpg" class="card-img-top img-fluid" alt="Brownie"><div class="card-body"><h5 class="card-title">Brownie</h5><p class="card-text">Decadent brownie.</p><p class="fw-bold text-danger">$5.99</p></div></div></div>
+        <div class="col-md-4"><div class="card"><img src="src/img.tiramisu.jpg" class="card-img-top img-fluid" alt="Tiramisu"><div class="card-body"><h5 class="card-title">Tiramisu</h5><p class="card-text">Italian coffee dessert.</p><p class="fw-bold text-danger">$7.49</p></div></div></div>
+        <div class="col-md-4"><div class="card"><img src="src/img.chocolate pudding.jpg" class="card-img-top img-fluid" alt="Chocolate Pudding"><div class="card-body"><h5 class="card-title">Chocolate Pudding</h5><p class="card-text">Creamy pudding.</p><p class="fw-bold text-danger">$5.49</p></div></div></div>
+        <div class="col-md-4"><div class="card"><img src="src/img.fruit tart.jpg" class="card-img-top img-fluid" alt="Fruit Tart"><div class="card-body"><h5 class="card-title">Fruit Tart</h5><p class="card-text">Seasonal fruit tart.</p><p class="fw-bold text-danger">$6.49</p></div></div></div>
+      </div>
+    </div>
+
+    <!-- SPECIAL OFFERS (kept as in your file) -->
+    <div class="tab-pane fade" id="offers">
+      <h2 class="section-title">Friday Special Offers</h2>
+
+      <h5>Tonight's Specials - Mains</h5>
+      <table class="table">
+        <thead><tr><th>Item</th><th>Description</th><th>Price</th></tr></thead>
+        <tbody>
+          <tr><td>Special Pasta</td><td>Chef's special creamy pasta</td><td class="fw-bold text-danger">$11.99</td></tr>
+          <tr><td>Grilled Salmon</td><td>With lemon butter sauce</td><td class="fw-bold text-danger">$15.49</td></tr>
+          <tr><td>Cheese Burger</td><td>Served with fries</td><td class="fw-bold text-danger">$9.99</td></tr>
+        </tbody>
+      </table>
+
+      <h5>Dessert Specials</h5>
+      <table class="table table-striped">
+        <thead><tr><th>Item</th><th>Description</th><th>Price</th></tr></thead>
+        <tbody>
+          <tr><td>Chocolate Lava Cake</td><td>Rich molten chocolate inside</td><td class="fw-bold text-danger">$6.49</td></tr>
+          <tr><td>Vanilla Sundae</td><td>With nuts and syrup</td><td class="fw-bold text-danger">$4.49</td></tr>
+        </tbody>
+      </table>
+
+      <h5>Drink Specials</h5>
+      <table class="table table-bordered">
+        <thead><tr><th>Drink</th><th>Price</th></tr></thead>
+        <tbody>
+          <tr><td>House Wine</td><td class="fw-bold text-danger">$5.99</td></tr>
+          <tr><td>Margarita</td><td class="fw-bold text-danger">$7.49</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+</div>
+
+<!-- FOOTER (unified with Home’s style) -->
+<footer class="bg-dark text-light pt-5 pb-4">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-3 mb-4">
+        <h4 class="text-warning">Black Forge</h4>
+        <p>Experience the art of fine dining with our exquisite cuisine, impeccable service, and elegant atmosphere.</p>
+        <div class="d-flex gap-3">
+          <a href="#" class="text-light"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="text-light"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="text-light"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="text-light"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="col-md-2 offset-md-1 mb-4">
+        <h5 class="text-warning">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="../Home/index.html" class="text-light text-decoration-none">Home</a></li>
+          <li><a href="../About/about.html" class="text-light text-decoration-none">About</a></li>
+          <li><a href="./menu.html" class="text-light text-decoration-none">Menu</a></li>
+          <li><a href="../Reservations/reservations.html" class="text-light text-decoration-none">Reservations</a></li>
+          <li><a href="../Contact/contact.html" class="text-light text-decoration-none">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="col-md-3 mb-4">
+        <h5 class="text-warning">Opening Hours</h5>
+        <p>Monday - Saturday: 5:00 PM - 11:00 PM</p>
+        <p>Sunday: 5:00 PM - 9:00 PM</p>
+      </div>
+
+      <div class="col-md-3 mb-4">
+        <h5 class="text-warning">Contact</h5>
+        <p><i class="fas fa-envelope me-2"></i>Theblackforge@gmail.com</p>
+        <p><i class="fas fa-phone me-2"></i>077 813 3315</p>
+        <p><i class="fas fa-map-marker-alt me-2"></i>No 21 Kurungela, Colombo Road, Sri Lanka</p>
+      </div>
+    </div>
+
+    <div class="text-center pt-3 border-top border-secondary mt-4">
+      <small>© 2025 The Black Forge. All rights reserved.</small>
+    </div>
+  </div>
+</footer>
+
+<!-- Bootstrap JS + your menu JS (cart) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Keep your existing cart JS logic (unchanged). If you want, I can add persistence later. -->
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  // Cart icon in navbar
+  const navContainer = document.querySelector(".navbar .container");
+  if (navContainer && !document.querySelector(".cart-indicator")) {
+    const cartDiv = document.createElement("div");
+    cartDiv.className = "cart-indicator ms-3";
+    cartDiv.innerHTML = `
+      <button class="btn btn-outline-dark position-relative">
+        🛒 Cart
+        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger cart-count">0</span>
+      </button>`;
+    navContainer.appendChild(cartDiv);
+  }
+
+  let totalCount = 0;
+  const cartCountSpan = document.querySelector(".cart-count");
+
+  // Add-to-cart controls under each card price
+  document.querySelectorAll(".card").forEach(card => {
+    const priceTag = card.querySelector(".fw-bold.text-danger");
+    if (priceTag && !card.querySelector(".cart-controls")) {
+      const cartControls = document.createElement("div");
+      cartControls.className = "cart-controls mt-2 text-center";
+      cartControls.innerHTML = `
+        <button class="btn btn-sm btn-success add-btn">Add to Cart</button>
+        <div class="quantity mt-2 d-none">
+          <button class="btn btn-sm btn-danger decrease">-</button>
+          <span class="mx-2 fw-bold count">1</span>
+          <button class="btn btn-sm btn-primary increase">+</button>
+        </div>`;
+      priceTag.parentElement.appendChild(cartControls);
+
+      const addBtn = cartControls.querySelector(".add-btn");
+      const quantityDiv = cartControls.querySelector(".quantity");
+      const countSpan = cartControls.querySelector(".count");
+
+      addBtn.addEventListener("click", () => {
+        addBtn.classList.add("d-none");
+        quantityDiv.classList.remove("d-none");
+        totalCount++;
+        cartCountSpan.textContent = totalCount;
+      });
+
+      quantityDiv.querySelector(".increase").addEventListener("click", () => {
+        let c = parseInt(countSpan.textContent, 10);
+        countSpan.textContent = c + 1;
+        totalCount++;
+        cartCountSpan.textContent = totalCount;
+      });
+
+      quantityDiv.querySelector(".decrease").addEventListener("click", () => {
+        let c = parseInt(countSpan.textContent, 10);
+        if (c > 1) {
+          countSpan.textContent = c - 1;
+          totalCount--;
+        } else {
+          quantityDiv.classList.add("d-none");
+          addBtn.classList.remove("d-none");
+          totalCount--;
+        }
+        cartCountSpan.textContent = Math.max(totalCount, 0);
+      });
+    }
+  });
+});
+</script>
+</body>
+</html>
