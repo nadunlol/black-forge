@@ -11,12 +11,22 @@
 <!-- Google Font -->
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
 
+<!-- Font Awesome (footer icons) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
 <!-- Use site styles (dark red) -->
 <link rel="stylesheet" href="../Home/css/style.css">
 
 <style>
   :root{ --brand:#620707; }
   body { font-family: 'Playfair Display', serif; background-color: #fffaf3; color: #4e342e; }
+  .navbar, footer { font-family: 'Inter', sans-serif; }
+  /* same serif the other pages show; Playfair Display is only loaded here */
+  .navbar h3, footer h4, footer h5 { font-family: 'Times New Roman', serif; }
+  .card .cart-controls { margin-top: .5rem; }
+  .offer-cart { width: 190px; }
+  #offers td { vertical-align: middle; }
+  #offers .cart-controls .btn { padding: 6px 16px; white-space: nowrap; }
   h2.section-title { text-align: center; margin: 40px 0 30px; color: var(--brand); font-weight: 600; }
   .card { border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); background-color: #fffdf8; }
   .card img { border-radius: 12px 12px 0 0; height: 200px; object-fit: cover; }
@@ -25,25 +35,47 @@
   .fw-bold.text-danger { color: var(--brand) !important; }
   .drink-subtitle { text-align:center; margin-top:30px; margin-bottom:20px; font-size:1.5rem; color:var(--brand); font-weight:600;}
 </style>
+<!-- Dark mode -->
+<link rel="stylesheet" href="../Shared/theme.css">
+<script src="../Shared/theme.js"></script>
+<!-- Cart -->
+<link rel="stylesheet" href="../Shared/cart.css">
+<script src="../Shared/cart.js"></script>
 </head>
 <body>
 
 <!-- NAVBAR (unified with Home) -->
 <nav class="navbar navbar-expand-lg bg-body-tertiary">
   <div class="container">
-    <a class="navbar-brand" href="../Home/index.html"><h3><span class="text-primary">Black </span>Forge</h3></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+    <a class="navbar-brand" href="../Home/index.html"><h3> <span class="text-primary">Black </span>Forge </h3></a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+      data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+      aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
     </button>
-    <div class="collapse navbar-collapse" id="navbarNav">
+    
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
       <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item"><a class="nav-link" href="../Home/index.html">Home</a></li>
-        <li class="nav-item"><a class="nav-link active" aria-current="page" href="./menu.html">Menu</a></li>
-        <li class="nav-item"><a class="nav-link" href="../Reservations/reservations.html">Reservations</a></li>
-        <li class="nav-item"><a class="nav-link" href="../About/about.html">About Us</a></li>
-        <li class="nav-item"><a class="nav-link" href="../Contact/contact.html">Contact</a></li>
-        <li class="nav-item ms-lg-3"><a class="btn btn-primary" href="../Reservations/reservations.html">Reserve a table</a></li>
-      </ul>
+        <li class="nav-item">
+          <a class="nav-link" href="../Home/index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="../AboutUs/aboutus.html">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="../Menu/Menu.html">Menu</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="../Reservations/reservations.html">Reservations</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="../Contact/contact.html">Contact</a>
+        </li>
+        <li class="nav-item ms-lg-3">
+          <a class="btn btn-primary" href="../Reservations/reservations.html">Reserve a table</a>
+        </li>
+      </ul> 
     </div>
   </div>
 </nav>
@@ -160,121 +192,59 @@
 </div>
 
 <!-- FOOTER (unified with Home’s style) -->
-<footer class="bg-dark text-light pt-5 pb-4">
+<footer class="site-footer text-body pt-5 pb-4">
   <div class="container">
     <div class="row">
+
+      <!-- Logo and description -->
       <div class="col-md-3 mb-4">
         <h4 class="text-warning">Black Forge</h4>
         <p>Experience the art of fine dining with our exquisite cuisine, impeccable service, and elegant atmosphere.</p>
         <div class="d-flex gap-3">
-          <a href="#" class="text-light"><i class="fab fa-facebook-f"></i></a>
-          <a href="#" class="text-light"><i class="fab fa-instagram"></i></a>
-          <a href="#" class="text-light"><i class="fab fa-twitter"></i></a>
-          <a href="#" class="text-light"><i class="fab fa-youtube"></i></a>
+          <a href="#" class="text-body"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="text-body"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="text-body"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="text-body"><i class="fab fa-youtube"></i></a>
         </div>
       </div>
 
+      <!-- Quick Links -->
       <div class="col-md-2 offset-md-1 mb-4">
         <h5 class="text-warning">Quick Links</h5>
         <ul class="list-unstyled">
-          <li><a href="../Home/index.html" class="text-light text-decoration-none">Home</a></li>
-          <li><a href="../About/about.html" class="text-light text-decoration-none">About</a></li>
-          <li><a href="./menu.html" class="text-light text-decoration-none">Menu</a></li>
-          <li><a href="../Reservations/reservations.html" class="text-light text-decoration-none">Reservations</a></li>
-          <li><a href="../Contact/contact.html" class="text-light text-decoration-none">Contact</a></li>
+          <li><a href="../Home/index.html" class="text-body text-decoration-none">Home</a></li>
+          <li><a href="../AboutUs/aboutus.html" class="text-body text-decoration-none">About</a></li>
+          <li><a href="../Menu/Menu.html" class="text-body text-decoration-none">Menu</a></li>
+          <li><a href="../Reservations/reservations.html" class="text-body text-decoration-none">Reservations</a></li>
+          <li><a href="../Contact/contact.html" class="text-body text-decoration-none">Contact</a></li>
         </ul>
       </div>
 
+      <!-- Opening Hours -->
       <div class="col-md-3 mb-4">
         <h5 class="text-warning">Opening Hours</h5>
         <p>Monday - Saturday: 5:00 PM - 11:00 PM</p>
         <p>Sunday: 5:00 PM - 9:00 PM</p>
       </div>
 
-      <div class="col-md-3 mb-4">
+      <!-- Contact Info -->
+      <div class="col-md-3 offset-md-0.9 mb-4">
         <h5 class="text-warning">Contact</h5>
-        <p><i class="fas fa-envelope me-2"></i>Theblackforge@gmail.com</p>
+        <p><i class="fas fa-envelope me-2"></i>info@blackforge.com</p>
         <p><i class="fas fa-phone me-2"></i>077 813 3315</p>
-        <p><i class="fas fa-map-marker-alt me-2"></i>No 21 Kurungela, Colombo Road, Sri Lanka</p>
+        <p><i class="fas fa-map-marker-alt me-2"></i>123 Main St, Kurunegala, Sri Lanka</p>
       </div>
+
     </div>
 
+    <!-- Copyright -->
     <div class="text-center pt-3 border-top border-secondary mt-4">
-      <small>© 2025 The Black Forge. All rights reserved.</small>
+      <small>© 2025 Black Forge. All rights reserved.</small>
     </div>
   </div>
 </footer>
 
-<!-- Bootstrap JS + your menu JS (cart) -->
+<!-- Bootstrap JS -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
-<!-- Keep your existing cart JS logic (unchanged). If you want, I can add persistence later. -->
-<script>
-document.addEventListener("DOMContentLoaded", function() {
-  // Cart icon in navbar
-  const navContainer = document.querySelector(".navbar .container");
-  if (navContainer && !document.querySelector(".cart-indicator")) {
-    const cartDiv = document.createElement("div");
-    cartDiv.className = "cart-indicator ms-3";
-    cartDiv.innerHTML = `
-      <button class="btn btn-outline-dark position-relative">
-        🛒 Cart
-        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger cart-count">0</span>
-      </button>`;
-    navContainer.appendChild(cartDiv);
-  }
-
-  let totalCount = 0;
-  const cartCountSpan = document.querySelector(".cart-count");
-
-  // Add-to-cart controls under each card price
-  document.querySelectorAll(".card").forEach(card => {
-    const priceTag = card.querySelector(".fw-bold.text-danger");
-    if (priceTag && !card.querySelector(".cart-controls")) {
-      const cartControls = document.createElement("div");
-      cartControls.className = "cart-controls mt-2 text-center";
-      cartControls.innerHTML = `
-        <button class="btn btn-sm btn-success add-btn">Add to Cart</button>
-        <div class="quantity mt-2 d-none">
-          <button class="btn btn-sm btn-danger decrease">-</button>
-          <span class="mx-2 fw-bold count">1</span>
-          <button class="btn btn-sm btn-primary increase">+</button>
-        </div>`;
-      priceTag.parentElement.appendChild(cartControls);
-
-      const addBtn = cartControls.querySelector(".add-btn");
-      const quantityDiv = cartControls.querySelector(".quantity");
-      const countSpan = cartControls.querySelector(".count");
-
-      addBtn.addEventListener("click", () => {
-        addBtn.classList.add("d-none");
-        quantityDiv.classList.remove("d-none");
-        totalCount++;
-        cartCountSpan.textContent = totalCount;
-      });
-
-      quantityDiv.querySelector(".increase").addEventListener("click", () => {
-        let c = parseInt(countSpan.textContent, 10);
-        countSpan.textContent = c + 1;
-        totalCount++;
-        cartCountSpan.textContent = totalCount;
-      });
-
-      quantityDiv.querySelector(".decrease").addEventListener("click", () => {
-        let c = parseInt(countSpan.textContent, 10);
-        if (c > 1) {
-          countSpan.textContent = c - 1;
-          totalCount--;
-        } else {
-          quantityDiv.classList.add("d-none");
-          addBtn.classList.remove("d-none");
-          totalCount--;
-        }
-        cartCountSpan.textContent = Math.max(totalCount, 0);
-      });
-    }
-  });
-});
-</script>
 </body>
 </html>

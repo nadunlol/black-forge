@@ -1,0 +1,122 @@
+/* Theme button in the navbar */
+.theme-toggle{
+    width: 42px;
+    height: 42px;
+    border: 2px solid #620707;
+    border-radius: 50%;
+    background: transparent;
+    color: #620707;
+    transition: all 0.3s ease;
+}
+.theme-toggle:hover{
+    background-color: #620707;
+    color: #fff;
+}
+.theme-toggle:focus-visible{
+    outline: 3px solid #ffc107;
+    outline-offset: 2px;
+}
+
+/* Dark mode: Bootstrap handles most of it, these cover the site's own colours */
+[data-bs-theme="dark"]{
+    --page: #121212;
+    --surface: #1e1e1e;
+    --text: #e6e1dc;
+    --accent: #f08a8a;   /* the brand red is too dark to read on black */
+}
+[data-bs-theme="dark"] body{
+    background-color: var(--page);
+    color: var(--text);
+}
+[data-bs-theme="dark"] section.bg-light{
+    background-color: var(--page) !important;
+}
+[data-bs-theme="dark"] .card:not(.bg-body),
+[data-bs-theme="dark"] .bg-ash{
+    background-color: var(--surface) !important;
+    color: var(--text);
+}
+
+/* Navbar */
+[data-bs-theme="dark"] .navbar{
+    background-color: var(--surface) !important;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.6);
+}
+[data-bs-theme="dark"] .navbar .text-primary,
+[data-bs-theme="dark"] .nav-link{
+    color: var(--text) !important;
+}
+[data-bs-theme="dark"] .navbar .navbar-brand{
+    color: var(--accent);
+}
+[data-bs-theme="dark"] .nav-link::after{
+    background-color: var(--accent);
+}
+[data-bs-theme="dark"] .theme-toggle{
+    border-color: #ffc107;
+    color: #ffc107;
+}
+[data-bs-theme="dark"] .theme-toggle:hover{
+    background-color: #ffc107;
+    color: #121212;
+}
+
+/* Headings, prices and quotes */
+[data-bs-theme="dark"] h2.section-title,
+[data-bs-theme="dark"] .drink-subtitle,
+[data-bs-theme="dark"] .testimonial h5{
+    color: var(--text);
+}
+[data-bs-theme="dark"] .section-title::after{
+    background: var(--accent);
+}
+[data-bs-theme="dark"] .testimonials .testimonial p{
+    color: #bdb7b1;
+}
+[data-bs-theme="dark"] .fw-bold.text-danger{
+    color: var(--accent) !important;
+}
+[data-bs-theme="dark"] .card a.text-dark{
+    color: var(--text) !important;
+}
+
+/* Buttons turn see-through on hover, so their text must be light */
+[data-bs-theme="dark"] .navbar .btn-primary:hover,
+[data-bs-theme="dark"] .btn-primary:hover,
+[data-bs-theme="dark"] .btn-success:hover,
+[data-bs-theme="dark"] .btn-dark:hover{
+    color: var(--accent);
+    border-color: var(--accent);
+}
+[data-bs-theme="dark"] .cart-indicator .btn{
+    background-color: #2b2b2b;
+    color: var(--text);
+}
+
+/* Bootstrap's grey is too dim on dark cards */
+[data-bs-theme="dark"] .text-secondary{
+    color: #b5afa9 !important;
+}
+[data-bs-theme="dark"] .btn-outline-secondary{
+    color: #b5afa9;
+    border-color: #8a8580;
+}
+[data-bs-theme="dark"] .btn-outline-secondary:hover{
+    color: #fff;
+}
+
+/* Footer: light by default, dark in dark mode */
+.site-footer{
+    background-color: #f1efec;
+    border-top: 1px solid #ddd8d2;
+}
+.site-footer .text-warning{
+    color: #620707 !important;
+}
+[data-bs-theme="dark"] .site-footer{
+    background-color: #212529;
+    border-top-color: #343a40;
+}
+[data-bs-theme="dark"] .site-footer .text-warning{
+    color: #ffc107 !important;
+}

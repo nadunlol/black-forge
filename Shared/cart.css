@@ -1,0 +1,26 @@
+.cart-indicator{
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 1030;
+}
+.cart-thumb{
+    width: 64px;
+    height: 64px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.price-lkr{
+    font-weight: 700;
+    white-space: nowrap;
+}
+.price-usd{
+    margin-left: 8px;
+    font-weight: 400;
+    opacity: 0.75;
+}
+#cartPanel .price-usd{
+    display: block;
+    margin-left: 0;
+    font-size: 0.8rem;
+}
